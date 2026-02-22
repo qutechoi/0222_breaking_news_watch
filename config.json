@@ -1,0 +1,15 @@
+{
+  "max_items_per_run": 8,
+  "sources": [
+    {
+      "name": "Naver News Home",
+      "url": "https://news.naver.com/",
+      "match": "naver"
+    },
+    {
+      "name": "Daum News Home",
+      "url": "https://news.daum.net/",
+      "match": "daum"
+    }
+  ]
+}
